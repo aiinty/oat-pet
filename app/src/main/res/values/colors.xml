@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#FFF7F4FF</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="text_primary">#FF29233D</color>
+    <color name="text_secondary">#FF746D87</color>
+    <color name="coin">#FFE19A22</color>
+</resources>
